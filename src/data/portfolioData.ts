@@ -195,7 +195,7 @@ export const portfolioData: Record<Lang, MinimalPortfolioContent> = {
     },
     aboutSection: {
       heading: 'HAKKIMDA',
-      text: `Türkiye'de doğdum, 8,9 yaşlarımda sosyal medyanın yeni yeni patladığı zaman videlar çekmeye başladım oyun / vlog / yarışma vb. 13 yaşlarımda ilk pazar tecrübemi tattım. ve şieketlerin sosyal medyalarını yönetmek için onlara teklifler sundum. 18 yaşımda ilk şirketimi kurdum artık müşteri kapatma seviyelerine gelmiştim ve ilk işlerimi almaya başladım. 18 yaşımın yarısında ilk ortaklıklarımı yaptım. ve aileden uzak kendi evime çıktım. 19 yaşımda yapay zekanın çıkmasıyla kendi ai ekibimi ve girişimlerimi oldukça hızlandırdım. daha yaşım çok gen bu yolları görşüm yaşamış şuan ve bu yollarda geçmiş işi mutfağında öğrenebileceğim hem çalışma arkadaşları ve mentorlar arıyorum.`
+      text: `sana attırm hakkımda`
     },
     footer: 'Ali Eren Başar',
   },
